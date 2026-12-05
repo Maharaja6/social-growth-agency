@@ -1,56 +1,119 @@
-# Social Growth — Digital Marketing Agency Website
+# Social Growth – Digital Marketing Agency Website
 
-A responsive, multi-page agency website built with React, Vite, Tailwind CSS v4, React Router and Lucide icons.
+A modern, responsive, and professionally designed website for **Social Growth Digital Marketing Agency**, built to showcase digital marketing services, agency information, portfolio highlights, and contact options.
 
-## Pages
-- Home (`/`)
-- About (`/about`)
-- Services (`/services`)
-- Portfolio (`/portfolio`)
-- Contact (`/contact`)
+🌐 **Live Website:** https://social-growth-agency-beta.vercel.app/
 
-## Run locally
+## 📌 Project Overview
 
-1. Install Node.js (LTS).
-2. Extract this project folder.
-3. Open the folder in VS Code.
-4. Open Terminal and run:
+Social Growth is a digital marketing agency website developed as a web development assignment. The website focuses on presenting agency services through a clean user interface, modern design, and responsive layouts.
+
+The project includes multiple pages to help visitors explore the agency, understand its services, view portfolio concepts, and reach out through the contact section.
+
+## ✨ Features
+
+- **Home Page** – Agency introduction, key highlights, and calls to action.
+- **About Page** – Agency overview, mission, vision, and core values.
+- **Services Page** – Overview of digital marketing services.
+- **Portfolio Page** – Illustrative portfolio concepts and creative showcases.
+- **Contact Page** – Contact section with enquiry interface.
+- **Responsive Design** – Layout optimized for desktop, tablet, and mobile devices.
+- **Modern UI** – Clean visual design with a dark navy and orange color theme.
+- **Smooth Navigation** – Easy navigation across all website pages.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Vite | Development server and build tool |
+| Tailwind CSS | Styling and responsive layouts |
+| React Router DOM | Page navigation |
+| Lucide React | Icons |
+| Vercel | Deployment |
+| Git & GitHub | Version control |
+
+## 📂 Project Structure
+
+```text
+social-growth-agency/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── About.jsx
+│   │   ├── Services.jsx
+│   │   ├── Portfolio.jsx
+│   │   └── Contact.jsx
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Maharaja6/social-growth-agency.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd social-growth-agency
+```
+
+### 3. Install Dependencies
 
 ```bash
 npm install
+```
+
+### 4. Start the Development Server
+
+```bash
 npm run dev
 ```
 
-5. Open the local URL printed by Vite (usually `http://localhost:5173`).
+Open the local URL displayed in your terminal to view the website.
 
-## Build for production
+### 5. Create a Production Build
 
 ```bash
 npm run build
-npm run preview
 ```
 
-The production files are generated in `dist/`.
+## 🌐 Deployment
 
-## Before publishing for the agency
-1. Confirm the agency's approved logo, brand colours and exact business details.
-2. Add a verified WhatsApp number and official email in `src/pages/Contact.jsx`:
-   - `WHATSAPP_NUMBER` should contain country code and digits only, e.g. `919876543210`.
-   - `EMAIL_ADDRESS` should be the approved business email.
-3. Replace concept portfolio entries with approved real projects. Do not present demo concepts as client work.
-4. Confirm services, address, social links, team details and all claims with the company.
-5. Add a real backend or form service if enquiries need to be stored and managed.
+The website is deployed using **Vercel**.
 
-## Deployment (Vercel)
-- Push the project to GitHub.
-- In Vercel, import the repository.
-- Framework preset: Vite.
-- Build command: `npm run build`.
-- Output directory: `dist`.
-- Deploy.
+**Live URL:** https://social-growth-agency-beta.vercel.app/
 
-## Important notes
-- The contact form validates the required fields and opens WhatsApp or the visitor's email app once verified contact details are configured.
-- The contact form does not currently store submissions in a database.
-- Portfolio entries and dashboard-style graphics are illustrative demo content, not verified company results.
-- Confirm the company's actual address and public contact details before publishing.
+## 📝 Project Note
+
+This project was developed as a website development assignment. Portfolio entries are illustrative concept works created to demonstrate creative direction and digital capabilities. Official client projects and verified campaign results can be added with agency approval.
+
+Official WhatsApp and email contact details can be integrated once provided by the agency.
+
+## 👨‍💻 Developer
+
+**Maharaja B**
+
+- GitHub: [Maharaja6](https://github.com/Maharaja6)
+- Project Repository: [Social Growth Agency](https://github.com/Maharaja6/social-growth-agency)
+- Live Website: [View Website](https://social-growth-agency-beta.vercel.app/)
+
+---
+
+**Built with React.js and Tailwind CSS.**
