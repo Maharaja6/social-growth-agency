@@ -1,0 +1,18 @@
+import { HeartHandshake, Lightbulb, Compass, ShieldCheck } from 'lucide-react'
+import PageHero from '../components/PageHero'
+import SectionHeading from '../components/SectionHeading'
+import CTA from '../components/CTA'
+
+const values = [
+  { icon: HeartHandshake, title: 'People-first thinking', text: 'We begin by understanding the people behind every business and the audiences they want to reach.' },
+  { icon: Lightbulb, title: 'Curiosity & creativity', text: 'We stay open to new ideas and look for fresh ways to communicate a brand’s value.' },
+  { icon: Compass, title: 'Purposeful strategy', text: 'Every activity should have a reason, a direction and a clear connection to the bigger goal.' },
+  { icon: ShieldCheck, title: 'Honest collaboration', text: 'Clear expectations and straightforward communication make better partnerships.' },
+]
+export default function About() {
+  return <><PageHero eyebrow="ABOUT SOCIAL GROWTH" title={<>A growth partner for brands with <span className="orange-text">ambition.</span></>} description="We believe digital marketing works best when strategy, creativity and meaningful communication come together."/>
+    <section className="section-space"><div className="container-width grid gap-14 lg:grid-cols-[.9fr_1.1fr]"><div><p className="eyebrow">OUR APPROACH</p><h2 className="display mt-4 text-4xl font-extrabold leading-tight sm:text-5xl">Make digital feel a little more <span className="orange-text">human.</span></h2></div><div className="space-y-5 text-base leading-8 text-muted"><p>Social Growth is presented here as a digital marketing agency focused on helping businesses strengthen their online presence. We bring together the building blocks of digital growth: brand communication, social media, search visibility, paid campaigns and web experiences.</p><p>Our approach is simple: understand the business, identify the opportunity, create a practical plan and keep improving the work as we learn.</p><p className="rounded-xl border border-orange/20 bg-orange/5 p-5 text-sm leading-7 text-orange">This website is a proposed digital presence concept. Company history, team credentials and performance claims should be added only after confirmation from the agency.</p></div></div></section>
+    <section className="border-y border-white/10 bg-[#0a192b] py-24"><div className="container-width"><SectionHeading eyebrow="WHAT GUIDES US" title={<>The values behind the <span className="orange-text">work.</span></>} description="A strong digital partnership is built on more than deliverables."/><div className="mt-12 grid gap-5 sm:grid-cols-2">{values.map(({icon:Icon,title,text},i)=><div key={title} className="surface rounded-2xl p-7"><span className="grid h-12 w-12 place-items-center rounded-xl bg-orange/10 text-orange"><Icon size={22}/></span><p className="mt-6 text-xs font-bold tracking-widest text-slate-500">0{i+1}</p><h3 className="display mt-2 text-xl font-bold">{title}</h3><p className="mt-3 text-sm leading-7 text-muted">{text}</p></div>)}</div></div></section>
+    <section className="section-space"><div className="container-width grid gap-8 rounded-3xl border border-white/10 bg-gradient-to-r from-[#11243c] to-[#0c1b2f] p-8 md:grid-cols-3 md:p-12"><div className="md:col-span-1"><p className="eyebrow">OUR MISSION</p><h3 className="display mt-3 text-2xl font-extrabold">Make growth more accessible.</h3></div><p className="text-sm leading-7 text-muted md:col-span-2">To help businesses make confident digital decisions through useful strategy, creative communication and practical digital solutions.</p></div></section><CTA/>
+  </>
+}

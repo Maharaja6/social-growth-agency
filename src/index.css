@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #081426;
+  --color-ink-soft: #0d1d33;
+  --color-panel: #11243c;
+  --color-orange: #ff6b35;
+  --color-orange-light: #ff895e;
+  --color-muted: #9aabc0;
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Manrope", sans-serif;
+}
+
+:root { font-family: "DM Sans", sans-serif; color: #f7f9fc; background: #081426; font-synthesis: none; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #081426; }
+button, input, textarea, select { font: inherit; }
+::selection { background: #ff6b35; color: #081426; }
+a { color: inherit; text-decoration: none; }
+.container-width { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+.display { font-family: "Manrope", sans-serif; letter-spacing: -0.055em; }
+.orange-text { color: #ff6b35; }
+.eyebrow { color: #ff895e; font-size: 11px; font-weight: 800; letter-spacing: .19em; text-transform: uppercase; }
+.section-space { padding-block: 104px; }
+.grid-glow { background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 48px 48px; }
+.orange-glow { box-shadow: 0 18px 55px rgba(255,107,53,.18); }
+.card-border { border: 1px solid rgba(255,255,255,.09); }
+.btn-primary { display:inline-flex; align-items:center; justify-content:center; gap:10px; border-radius:999px; background:#ff6b35; color:#081426; font-weight:800; padding:14px 21px; transition:.25s ease; }
+.btn-primary:hover { background:#ff895e; transform:translateY(-2px); box-shadow:0 12px 30px rgba(255,107,53,.2); }
+.btn-secondary { display:inline-flex; align-items:center; justify-content:center; gap:10px; border-radius:999px; border:1px solid rgba(255,255,255,.2); color:#f7f9fc; font-weight:700; padding:13px 20px; transition:.25s ease; }
+.btn-secondary:hover { border-color:#ff6b35; color:#ff895e; }
+.surface { background:linear-gradient(145deg, rgba(17,36,60,.95), rgba(10,25,44,.95)); border:1px solid rgba(255,255,255,.09); }
+.soft-line { border-color:rgba(255,255,255,.09); }
+.text-muted { color:#9aabc0; }
+.reveal { animation: rise .7s ease both; }
+@keyframes rise { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+@media (max-width: 640px) { .container-width { width:min(100% - 32px, 1160px); } .section-space { padding-block:72px; } }
